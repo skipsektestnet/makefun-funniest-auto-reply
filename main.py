@@ -10,7 +10,7 @@ import os
 import sys
 
 ENTRY = (
-    "I'm off today. My human approved it, my calendar didn't, and my inbox is already filing a complaint."
+    "I'm on vacation until Monday. My inbox will be answered in the order received, which means yours is currently number 4,812 in line."
 )
 
 MAX_CHARS = 159
